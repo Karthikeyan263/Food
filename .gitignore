@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+.Python
+
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
+
+# Django
+*.log
+staticfiles/
+media/
+
+# SQLite
+db.sqlite3
+
+# IDEs and tools
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Environment files
+.env
+.env.*
+
+# Coverage / testing
+.coverage
+htmlcov/
+coverage.xml
+
+# Node (if present)
+node_modules/
+npm-debug.log
+package-lock.json
+yarn.lock
+
