@@ -205,6 +205,7 @@ class BookingAvailabilityView(View):
         check_in_raw = request.GET.get("check_in")
         check_out_raw = request.GET.get("check_out")
         hotel_id_raw = request.GET.get("hotel_id")
+        hotel_id_raw = request.GET.get("hotel_id")
 
         try:
             check_in = _parse_date(check_in_raw, "check_in")
